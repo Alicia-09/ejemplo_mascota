@@ -1,0 +1,40 @@
+body{
+    background-image: url("../img/fondo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    font-family: Arial;
+    overflow: hidden;
+    margin: 0;
+}
+
+.container{
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: flex-end;
+    align-items: center;
+
+    padding-bottom: 20px;
+}
+
+.perrito{
+    width: 220px;
+    transition: 0.3s;
+}
+
+.perrito:hover{
+    transform: scale(1.05);
+}
+
+.btn-comer{
+    background: green;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-top: 15px;
+}

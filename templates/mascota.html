@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mi Mascota</title>
+<link
+rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}"
+>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="container text-center mt-5">
+
+    <h1>{{ mascota.nombre }}</h1>
+
+    <h3>Hambre: {{ mascota.hambre }}</h3>
+
+    {% if mascota.hambre >= 50 %}
+
+        <img
+            src="{{ url_for('static', filename='img/perro_feliz.png') }}"
+            width="300" class="perrito"
+        >
+
+    {% else %}
+
+        <img
+            src="{{ url_for('static', filename='img/perro_hambre.png') }}"
+            width="300" class="perrito"
+        >
+
+    {% endif %}
+
+    <br><br>
+
+    <a href="/comer" class="btn btn-success">
+        Dar comida
+    </a>
+
+</body>
+</html>
